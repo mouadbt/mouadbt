@@ -15,7 +15,7 @@ I am Mouad, a full stack developer focused on building useful digital products w
 - +2 years of experience as a full stack developer
 - Strong focus on clean UI, usability, and practical UX
 - Experience working with modern frontend, backend, and CMS ecosystems
-- -Experience with AI-powered development and agentic workflows
+- Experience with AI-powered development and agentic workflows
 - I care about simplicity, privacy, and useful software
 
 ---
